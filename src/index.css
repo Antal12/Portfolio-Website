@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", sans-serif;
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* --- Base Fixes --- */
+body {
+  @apply bg-slate-950 text-white antialiased;
+  margin: 0;
+  line-height: 1.5; /* Text spacing theek karne ke liye */
+}
+
+/* --- Premium Utilities --- */
+@utility glass-effect {
+  @apply bg-slate-900/60 backdrop-blur-xl border border-white/10 rounded-3xl;
+}
+
+@utility text-gradient {
+  @apply bg-gradient-to-r from-cyan-400 to-emerald-400 bg-clip-text text-transparent;
+}
+
+@utility section-padding {
+  @apply py-20 px-6 md:px-12 max-w-7xl mx-auto;
+}
+
+/* --- Animation Class --- */
+.animate-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
