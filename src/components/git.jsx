@@ -32,15 +32,15 @@ export default function GetInTouch() {
           </h2>
 
           <p className="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">
-            I’m a Full-Stack Developer with hands-on experience in building scalable
-            backend systems and modern web applications.  
-            Let’s discuss how I can help bring your ideas to life.
+            I'm a Backend-focused .NET Full-Stack Developer with hands-on experience in building
+            enterprise web applications, RESTful APIs, and AI-powered automation systems.  
+            Let's discuss how I can help bring your ideas to life.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
             {/* Email CTA */}
             <motion.a
-              href="mailto:gouravvines20@gmail.com?subject=Project%20Discussion&body=Hi%20Gourav,%20I%20would%20like%20to%20discuss%20a%20project."
+              href="mailto:gouravantalvines20@gmail.com?subject=Project%20Discussion&body=Hi%20Gourav,%20I%20would%20like%20to%20discuss%20a%20project."
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="px-12 py-5 bg-white text-slate-950 font-black rounded-2xl hover:bg-cyan-400 transition-all shadow-[0_20px_40px_rgba(255,255,255,0.1)] flex items-center gap-3"
@@ -71,7 +71,7 @@ export default function GetInTouch() {
               <p className="text-slate-500 text-xs uppercase font-bold tracking-widest mb-1">
                 Email
               </p>
-              <p className="text-white font-medium">gouravvines20@gmail.com</p>
+              <p className="text-white font-medium">gouravantalvines20@gmail.com</p>
             </div>
 
             <div>

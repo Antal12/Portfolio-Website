@@ -11,15 +11,15 @@ export default function Navigation({ scrolled }) {
     { name: "About", id: "about" },
     { name: "Experience", id: "experience" },
     { name: "Projects", id: "projects" },
-    { name: "Skills", id: "skill" }, // make sure this matches section id exactly
+    { name: "Skills", id: "skill" },
+    { name: "Education", id: "certifications" },
     { name: "Contact", id: "contact" },
   ]
 
-  // Smooth scroll with offset for fixed navbar
   const handleScroll = (id) => {
     const element = document.getElementById(id)
     if (element) {
-      const offset = 80 // navbar height
+      const offset = 80
       const elementPosition = element.getBoundingClientRect().top + window.pageYOffset
       const offsetPosition = elementPosition - offset
 
@@ -27,7 +27,7 @@ export default function Navigation({ scrolled }) {
         top: offsetPosition,
         behavior: "smooth"
       })
-      setMobileMenuOpen(false) // close mobile menu on click
+      setMobileMenuOpen(false)
     }
   }
 
@@ -39,7 +39,7 @@ export default function Navigation({ scrolled }) {
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           className="flex items-center gap-3 cursor-pointer"
-          onClick={() => handleScroll('about')} // scroll to top / about
+          onClick={() => handleScroll('about')}
         >
           <div className="w-10 h-10 bg-gradient-to-br from-cyan-400 to-emerald-400 rounded-xl flex items-center justify-center font-black text-slate-950">
             GK
@@ -58,7 +58,7 @@ export default function Navigation({ scrolled }) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: i * 0.1 }}
               onClick={() => handleScroll(link.id)}
-              className="px-5 py-2 text-sm font-bold text-slate-400 hover:text-cyan-400 transition-colors relative group"
+              className="px-4 py-2 text-sm font-bold text-slate-400 hover:text-cyan-400 transition-colors relative group"
             >
               {link.name}
               <span className="absolute bottom-0 left-1/2 w-0 h-0.5 bg-cyan-400 transition-all duration-300 group-hover:w-1/2 group-hover:left-1/4"></span>

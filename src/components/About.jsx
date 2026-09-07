@@ -4,39 +4,36 @@ import { motion } from "framer-motion"
 import { Code2, Rocket, Heart, Database, Server } from "lucide-react"
 
 export default function About() {
-  // Stats updated with Gourav Kumar's professional background
   const stats = [
     { 
       label: "Role", 
-      value: "Software Engineer Trainee", // [cite: 10]
+      value: "Software Engineer", 
       icon: <Server className="text-cyan-400" />, 
       targetId: "experience" 
     },
     { 
       label: "Expertise", 
-      value: ".NET Core 9 & SQL", // [cite: 23, 32]
+      value: ".NET Core 9 & SQL", 
       icon: <Database className="text-emerald-400" />, 
-      targetId: "skills" 
+      targetId: "skill" 
     },
     { 
       label: "Passion", 
-      value: "Full-Stack Development", // [cite: 3]
+      value: "AI + Full-Stack", 
       icon: <Heart className="text-pink-400" />, 
       targetId: null 
     },
   ]
 
-  // Resume download handler for Gourav Kumar
   const handleDownload = () => {
-    window.open("/Gourav_Kumar_Resume.pdf", "_blank")
+    window.open("/Gourav_Kumar_DotNet_Resume.pdf", "_blank")
   }
 
-  // Smooth scroll to section
   const scrollToSection = (id) => {
     if (!id) return
     const element = document.getElementById(id)
     if (element) {
-      const offset = 80 // Navbar height offset
+      const offset = 80
       const topPos = element.getBoundingClientRect().top + window.pageYOffset - offset
       window.scrollTo({ top: topPos, behavior: "smooth" })
     }
@@ -58,7 +55,7 @@ export default function About() {
             <div className="relative z-10 rounded-[3rem] overflow-hidden border border-white/10 glass-effect p-4">
               <div className="aspect-[4/5] rounded-[2.5rem] bg-slate-800 overflow-hidden flex items-center justify-center group">
                 <img
-                  src="/Gourav.jpeg" // Updated to use your uploaded image
+                  src="/Gourav.jpeg"
                   alt="Gourav Kumar Profile"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   onError={(e) => {
@@ -68,12 +65,11 @@ export default function About() {
                 />
               </div>
             </div>
-            {/* Decorative blobs */}
             <div className="absolute -top-10 -left-10 w-40 h-40 bg-cyan-500/10 blur-3xl rounded-full" />
             <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-emerald-500/10 blur-3xl rounded-full" />
           </motion.div>
 
-          {/* Right: About Content for Gourav Kumar */}
+          {/* Right: About Content */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -85,12 +81,16 @@ export default function About() {
             </h2>
 
             <p className="text-slate-400 text-lg leading-relaxed mb-8">
-              Hello! I'm <span className="text-white font-bold">Gourav Kumar</span>[cite: 1], a 
-              <span className="text-cyan-400 font-semibold"> Full-Stack Developer</span> [cite: 3] 
-              specializing in the .NET ecosystem. Currently, I am a 
-              <span className="text-white"> Software Engineer Trainee</span> at Roamkaro Technology[cite: 10], 
-              where I focus on building robust APIs and optimizing application performance using 
-              <span className="text-white"> ASP.NET Core 9, SQL Server, and Entity Framework Core</span>[cite: 15, 23].
+              Hello! I'm <span className="text-white font-bold">Gourav Kumar</span>, a 
+              <span className="text-cyan-400 font-semibold"> Backend-focused .NET Full-Stack Developer</span> 
+              ,based in Noida, India. Currently working as a 
+              <span className="text-white"> Software Developer </span> at 
+              <span className="text-white"> Ascensive Technology </span>
+              <span className="text-white"> C#, ASP.NET Core 9, Entity Framework Core, and SQL Server</span>. 
+              I specialize in <span className="text-cyan-400">Clean Architecture</span>, 
+              Repository Pattern, LINQ, and database optimization for high-concurrency systems. 
+              I also have hands-on experience with <span className="text-cyan-400">Python/FastAPI</span> and 
+              <span className="text-cyan-400"> LLM-based backend automation</span>.
             </p>
 
             {/* Stats Grid */}

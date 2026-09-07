@@ -27,7 +27,7 @@ export default function Hero() {
           transition={{ delay: 0.5 }}
           className="px-4 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-sm font-bold mb-6 inline-block tracking-widest uppercase"
         >
-          Full-Stack .NET Developer
+          .NET Full-Stack Developer
         </motion.span>
 
         {/* Name */}
@@ -39,12 +39,12 @@ export default function Hero() {
 
         {/* Subtitle */}
         <p className="text-slate-400 text-lg md:text-xl max-w-3xl mx-auto mb-12 leading-relaxed">
-          Software Engineer with hands-on experience in building
-          <span className="text-white"> scalable backend systems</span>,
-          <span className="text-white"> RESTful APIs</span>, and
-          <span className="text-white"> enterprise web applications</span> using
-          <span className="text-white"> ASP.NET Core, Entity Framework Core</span>,
-          and <span className="text-white">SQL Server</span>.
+          Backend-focused <span className="text-white">.NET Full-Stack Developer</span> building
+          <span className="text-white"> enterprise web applications</span> and
+          <span className="text-white"> RESTful APIs</span> using
+          <span className="text-white"> ASP.NET Core 9, EF Core, SQL Server</span>, with strength in
+          <span className="text-white"> Clean Architecture</span>, database optimization, and
+          <span className="text-white"> AI/LLM automation</span>.
         </p>
 
         {/* CTA */}
@@ -57,7 +57,7 @@ export default function Hero() {
           </button>
 
           <a
-            href="mailto:gouravvines20@gmail.com"
+            href="mailto:gouravantalvines20@gmail.com"
             className="px-12 py-4 border border-white/20 rounded-2xl text-white font-bold hover:border-cyan-400 hover:text-cyan-400 transition-all"
           >
             Contact Me

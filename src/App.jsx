@@ -3,13 +3,13 @@
 import { useState, useEffect } from "react"
 import { motion } from "framer-motion"
 
-import Navigation from "./components/navi"
+import Navigation from "./components/Navi" // <-- FIXED: Capital 'N'
 import Hero from "./components/Hero"
 import About from "./components/About"
 import Experience from "./components/Exp"
 import Project from "./components/Project"
 import Skill from "./components/Skill"
-import Certifications from "./components/Certificate"
+import Education from "./components/Education"
 import Contact from "./components/Contact"
 import GetInTouch from "./components/git"
 
@@ -48,8 +48,8 @@ export default function App() {
           {/* Skills */}
           <Skill />
 
-          {/* Certifications */}
-          <Certifications />
+          {/* Education */}
+          <Education />
 
           {/* Contact */}
           <div className="relative">
@@ -84,6 +84,7 @@ export default function App() {
             <a
               href="https://github.com/Antal12"
               target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-cyan-400 transition-colors"
             >
               GitHub
@@ -91,6 +92,7 @@ export default function App() {
             <a
               href="https://linkedin.com/in/gourav-kumar-193b651b5/"
               target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-cyan-400 transition-colors"
             >
               LinkedIn

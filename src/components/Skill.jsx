@@ -4,40 +4,78 @@ import { motion } from "framer-motion"
 
 export default function Skill() {
   const skills = {
-    Backend: [
+    "Languages": [
       "C#",
-      "ASP.NET Core",
+      "SQL / T-SQL",
+      "JavaScript (ES6+)",
+      "Python",
+      "C++"
+    ],
+    ".NET & Backend": [
+      "ASP.NET Core 8/9",
+      ".NET Core",
+      "ASP.NET MVC",
+      "Razor Pages",
+      "RESTful Web API",
       "Entity Framework Core",
-      "RESTful APIs",
       "LINQ",
-      "MVC Architecture",
+      "Dapper",
+      "Dependency Injection",
+      "Middleware",
+      "Async/Await"
+    ],
+    "Architecture & Design": [
       "Clean Architecture",
-      "JWT Authentication"
+      "MVC",
+      "Repository Pattern",
+      "SOLID Principles",
+      "DTO Mapping",
+      "Microservices"
     ],
-    Frontend: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Razor Views",
-      "Tailwind CSS",
-      "Bootstrap",
-      "React (Basic)"
-    ],
-    Database: [
+    "Databases": [
       "SQL Server",
+      "PostgreSQL",
       "MySQL",
+      "MongoDB",
       "Stored Procedures",
-      "Database Design",
-      "Indexing & Optimization"
+      "Indexing",
+      "Transactions",
+      "Query Optimization",
+      "pgvector"
     ],
-    Tools: [
-      "Git",
-      "GitHub",
-      "Postman",
-      "Docker",
+    "Frontend": [
+      "React.js",
+      "Razor Views",
+      "JavaScript",
+      "AJAX",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Material UI"
+    ],
+    "Security": [
+      "JWT Authentication",
+      "RBAC",
+      "OAuth 2.0",
+      "API Key Auth",
+      "OWASP Top 10"
+    ],
+    "Cloud & DevOps": [
       "Azure DevOps",
-      "AWS DevOps",
-      "CI/CD"
+      "Docker",
+      "Git",
+      "CI/CD Pipelines",
+      "AWS (basics)"
+    ],
+    "Python & AI": [
+      "FastAPI",
+      "SQLAlchemy",
+      "Alembic",
+      "Pydantic",
+      "Microsoft Semantic Kernel",
+      "OpenAI / Gemini API",
+      "AWS Bedrock",
+      "LLM Intent Routing"
     ]
   }
 

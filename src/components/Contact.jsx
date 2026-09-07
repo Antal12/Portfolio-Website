@@ -8,8 +8,8 @@ export default function Contact() {
     { 
       icon: <Mail className="text-cyan-400" />, 
       label: "Email", 
-      value: "gouravvines20@gmail.com", 
-      link: "mailto:gouravvines20@gmail.com" 
+      value: "gouravantalvines20@gmail.com", 
+      link: "mailto:gouravantalvines20@gmail.com" 
     },
     { 
       icon: <Phone className="text-emerald-400" />, 
@@ -20,7 +20,7 @@ export default function Contact() {
     { 
       icon: <MapPin className="text-pink-400" />, 
       label: "Location", 
-      value: "Noida, Uttar Pradesh", 
+      value: "Noida, Uttar Pradesh, India", 
       link: "#" 
     },
   ]
@@ -59,7 +59,7 @@ export default function Contact() {
         >
           <h2 className="text-5xl md:text-7xl font-black mb-6 text-white">Get In <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-emerald-400">Touch</span></h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto">
-            Looking for a Full-Stack Developer to build scalable solutions? Let's discuss your next project.
+            Looking for a .NET Full-Stack Developer to build scalable backend solutions? Let's discuss your next project.
           </p>
         </motion.div>
 
@@ -73,7 +73,7 @@ export default function Contact() {
           >
             <h3 className="text-3xl font-bold text-white">Contact <span className="text-cyan-400">Information</span></h3>
             <p className="text-slate-400 leading-relaxed max-w-md">
-              I'm available for Backend and Front-end developer roles. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+              I'm available for Backend and Full-Stack developer roles. Whether you have a question or just want to say hi, I'll try my best to get back to you!
             </p>
 
             <div className="space-y-6">
@@ -134,7 +134,7 @@ export default function Contact() {
               </div>
               <div className="space-y-2">
                 <label className="text-sm font-bold text-slate-400 ml-1">Message</label>
-                <textarea rows="5" placeholder="Hi Gourav, I'd like to talk about..." className="w-full bg-slate-900/50 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-cyan-500 text-white transition-colors resize-none"></textarea>
+                <textarea rows={5} placeholder="Hi Gourav, I'd like to talk about..." className="w-full bg-slate-900/50 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-cyan-500 text-white transition-colors resize-none"></textarea>
               </div>
               <motion.a
                 href="https://wa.me/919997592688?text=Hi%20Gourav,%20I'd%20like%20to%20discuss%20a%20project." 
